@@ -1,2 +1,4 @@
-python-dotenv
+streamlit
 openai
+python-dotenv
+
